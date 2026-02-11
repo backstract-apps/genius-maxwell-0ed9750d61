@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: genius-maxwell-0ed9750d61-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: genius-maxwell-0ed9750d61
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
